@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploaderverify",
+        "uuid": 160560,
+        "checksum": "2obxi"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "production"
+    }
+}
